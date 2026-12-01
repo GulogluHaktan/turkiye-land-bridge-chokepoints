@@ -1,0 +1,15 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected ./.venv, got ./lb/../.venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected ./.venv, got ./lb/../.venv
+done PPO_nofc_1 10.813 1127.99 160
+done PPO_fc_2 11.626 1712.93 169
+done PPO_nofc_2 7.983 924.86 177
+done DQN_fc_2 11.609 1008.09 179
+done DQN_nofc_0 11.626 1651.52 185
+done PPO_fc_0 11.626 1508.24 193
+done DQN_nofc_2 11.139 1210.82 200
+done DQN_nofc_1 11.014 1040.3 213
+done PPO_fc_1 9.066 1062.92 222
+done PPO_nofc_0 9.898 1606.69 237
+done DQN_fc_1 11.152 1691.09 262
+done DQN_fc_0 11.088 1245.04 265
+rl done

@@ -1,0 +1,32 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected ./.venv, got ./lb/../.venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected ./.venv, got ./lb/../.venv
+overlap   0.0% | DR 0.12  3000: saving vs Cape 17.4%
+overlap   0.0% | DR 0.12 15000: saving vs Cape 59.4%
+overlap   0.0% | DR 0.23  3000: saving vs Cape 12.0%
+overlap   0.0% | DR 0.23 15000: saving vs Cape 37.9%
+overlap   0.0% | MC 0.23  3000: saving vs Cape 12.0%
+overlap   0.0% | MC 0.23 15000: saving vs Cape 37.9%
+overlap  12.5% | DR 0.12  3000: saving vs Cape 15.2%
+overlap  12.5% | DR 0.12 15000: saving vs Cape 52.1%
+overlap  12.5% | DR 0.23  3000: saving vs Cape 10.5%
+overlap  12.5% | DR 0.23 15000: saving vs Cape 33.3%
+overlap  12.5% | MC 0.23  3000: saving vs Cape 12.0%
+overlap  12.5% | MC 0.23 15000: saving vs Cape 37.9%
+overlap  24.8% | DR 0.12  3000: saving vs Cape 13.0%
+overlap  24.8% | DR 0.12 15000: saving vs Cape 44.8%
+overlap  24.8% | DR 0.23  3000: saving vs Cape 9.0%
+overlap  24.8% | DR 0.23 15000: saving vs Cape 28.6%
+overlap  24.8% | MC 0.23  3000: saving vs Cape 12.0%
+overlap  24.8% | MC 0.23 15000: saving vs Cape 37.9%
+overlap  50.0% | DR 0.12  3000: saving vs Cape 8.7%
+overlap  50.0% | DR 0.12 15000: saving vs Cape 29.9%
+overlap  50.0% | DR 0.23  3000: saving vs Cape 6.0%
+overlap  50.0% | DR 0.23 15000: saving vs Cape 19.1%
+overlap  50.0% | MC 0.23  3000: saving vs Cape 12.0%
+overlap  50.0% | MC 0.23 15000: saving vs Cape 37.9%
+overlap  75.0% | DR 0.12  3000: saving vs Cape 4.3%
+overlap  75.0% | DR 0.12 15000: saving vs Cape 15.0%
+overlap  75.0% | DR 0.23  3000: saving vs Cape 3.0%
+overlap  75.0% | DR 0.23 15000: saving vs Cape 9.7%
+overlap  75.0% | MC 0.23  3000: saving vs Cape 12.0%
+overlap  75.0% | MC 0.23 15000: saving vs Cape 37.9%

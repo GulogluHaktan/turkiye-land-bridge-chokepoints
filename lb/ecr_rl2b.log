@@ -1,0 +1,7 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected ./.venv, got ./lb/../.venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected ./.venv, got ./lb/../.venv
+done mpc_4 picked 0 val [9828.9, 9829.7, 9845.6, 9861.3, 9870.9, 9880.0, 9873.7, 9860.9, 9848.5, 9839.0]
+done mpc_2 picked 900000 val [9828.6, 9827.8, 9826.7, 9835.7, 9837.9, 9842.4, 9831.4, 9829.1, 9834.8, 9826.1]
+done mpc_1 picked 800000 val [9828.9, 9822.0, 9822.6, 9820.1, 9824.5, 9823.8, 9829.5, 9823.2, 9817.1, 9819.8]
+done mpc_3 picked 400000 val [9829.3, 9831.4, 9846.9, 9824.6, 9817.0, 9822.0, 9826.6, 9838.7, 9835.6, 9834.9]
+ecr rl2 done

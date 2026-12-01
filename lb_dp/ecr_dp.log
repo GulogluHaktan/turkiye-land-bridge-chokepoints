@@ -1,0 +1,17 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected ./.venv, got ./lb_dp/../.venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected ./.venv, got ./lb_dp/../.venv
+states 30618, actions 21
+policy iteration steps 5
+optimal done
+rule tuned (np.float64(0.0), np.float64(6.0))
+MPC safety 1.0 156.41322505491632
+MPC safety 1.25 113.49573208151955
+MPC safety 1.5 94.08816153323357
+MPC safety 1.75 89.65102193830577
+MPC safety 2.0 93.03859851021866
+MPC safety 2.5 139.32748822399276
+MPC safety tuned 1.75
+optimal                                discounted    88.103 (+0.00% vs optimal) | average/week 0.4405 (+0.00%)
+tuned dual-index rule                  discounted    89.484 (+1.57% vs optimal) | average/week 0.4469 (+1.46%)
+MPC (8-week fluid LP, tuned safety)    discounted    89.651 (+1.76% vs optimal) | average/week 0.4478 (+1.65%)
+share of the rule-optimal gap closed by MPC: discounted -12%, average -13%

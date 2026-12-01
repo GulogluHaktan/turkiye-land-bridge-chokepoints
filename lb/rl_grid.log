@@ -1,0 +1,30 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected ./.venv, got ./lb/../.venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected ./.venv, got ./lb/../.venv
+done cap0.25_emp0.08_1 2.935 rule 3.122 replay 73.5 rule 80.2
+done cap0.5_emp0.16_0 2.518 rule 2.628 replay 65.3 rule 69.2
+done cap1.0_emp0.08_0 1.812 rule 1.813 replay 46.9 rule 46.9
+done cap0.5_emp0.04_0 2.654 rule 2.535 replay 69.2 rule 66.2
+done cap0.5_emp0.04_1 2.473 rule 2.535 replay 65.2 rule 66.2
+done cap1.0_emp0.04_0 1.7 rule 1.709 replay 44.5 rule 43.9
+done cap0.25_emp0.16_0 2.938 rule 3.122 replay 72.8 rule 80.2
+done cap0.25_emp0.04_0 2.938 rule 3.122 replay 72.8 rule 80.2
+done cap0.5_emp0.08_1 2.493 rule 2.566 replay 79.6 rule 67.2
+done cap0.5_emp0.08_0 2.526 rule 2.566 replay 63.3 rule 67.2
+done cap0.25_emp0.04_1 2.935 rule 3.122 replay 73.5 rule 80.2
+done cap0.25_emp0.16_1 2.935 rule 3.122 replay 73.5 rule 80.2
+done cap1.0_emp0.16_0 2.01 rule 2.02 replay 52.9 rule 52.9
+done cap0.25_emp0.08_0 2.938 rule 3.122 replay 72.8 rule 80.2
+done cap0.25_emp0.08_2 2.934 rule 3.122 replay 80.8 rule 80.2
+done cap0.5_emp0.16_1 2.685 rule 2.628 replay 149.2 rule 69.2
+done cap0.5_emp0.04_2 2.535 rule 2.535 replay 62.2 rule 66.2
+done cap0.5_emp0.08_2 2.521 rule 2.566 replay 65.5 rule 67.2
+done cap1.0_emp0.16_1 2.019 rule 2.02 replay 52.9 rule 52.9
+done cap0.25_emp0.16_2 2.934 rule 3.122 replay 80.8 rule 80.2
+done cap1.0_emp0.04_2 1.713 rule 1.709 replay 43.9 rule 43.9
+done cap1.0_emp0.08_2 1.801 rule 1.813 replay 46.9 rule 46.9
+done cap0.25_emp0.04_2 2.934 rule 3.122 replay 80.8 rule 80.2
+done cap1.0_emp0.16_2 2.016 rule 2.02 replay 52.9 rule 52.9
+done cap1.0_emp0.08_1 1.845 rule 1.813 replay 46.9 rule 46.9
+done cap0.5_emp0.16_2 2.52 rule 2.628 replay 68.3 rule 69.2
+done cap1.0_emp0.04_1 1.823 rule 1.709 replay 61.1 rule 43.9
+grid done

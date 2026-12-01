@@ -1,0 +1,121 @@
+event,chokepoint,policy,mean,total,n
+0,Bab el-Mandeb Strait,always divert,0.51,2.55,5
+0,Bab el-Mandeb Strait,always wait,0.06120000000000001,0.30600000000000005,5
+0,Bab el-Mandeb Strait,"timeout (K tuned, event weight)",0.06120000000000001,0.30600000000000005,5
+0,Bab el-Mandeb Strait,"timeout (K tuned, shipment weight)",0.5508,2.7539999999999996,5
+0,Bab el-Mandeb Strait,KM stopping,0.5508,2.7539999999999996,5
+0,Bab el-Mandeb Strait,Weibull stopping,0.52224,2.6112,5
+0,Bab el-Mandeb Strait,stratified KM stopping (pre-onset level),0.06120000000000001,0.30600000000000005,5
+0,Bab el-Mandeb Strait,hindsight,0.06120000000000001,0.30600000000000005,5
+1,Bab el-Mandeb Strait,always divert,0.5099999999999999,538.56,1056
+1,Bab el-Mandeb Strait,always wait,8.670000000000078,9155.520000000082,1056
+1,Bab el-Mandeb Strait,"timeout (K tuned, event weight)",0.5144624999999999,543.2724,1056
+1,Bab el-Mandeb Strait,"timeout (K tuned, shipment weight)",0.510540909090909,539.1311999999999,1056
+1,Bab el-Mandeb Strait,KM stopping,0.5121056818181818,540.7836,1056
+1,Bab el-Mandeb Strait,Weibull stopping,0.5100579545454544,538.6211999999999,1056
+1,Bab el-Mandeb Strait,stratified KM stopping (pre-onset level),0.5119124999999999,540.5795999999999,1056
+1,Bab el-Mandeb Strait,hindsight,0.5099999999999999,538.56,1056
+2,Bosporus Strait,always divert,0.51,8.67,17
+2,Bosporus Strait,always wait,0.18359999999999999,3.1211999999999995,17
+2,Bosporus Strait,"timeout (K tuned, event weight)",0.18359999999999999,3.1211999999999995,17
+2,Bosporus Strait,"timeout (K tuned, shipment weight)",0.5436000000000001,9.241200000000001,17
+2,Bosporus Strait,KM stopping,0.5688000000000001,9.6696,17
+2,Bosporus Strait,Weibull stopping,0.5136,8.7312,17
+2,Bosporus Strait,stratified KM stopping (pre-onset level),0.5292,8.9964,17
+2,Bosporus Strait,hindsight,0.18359999999999999,3.1211999999999995,17
+3,Bosporus Strait,always divert,0.5099999999999999,7.649999999999999,15
+3,Bosporus Strait,always wait,0.16319999999999993,2.447999999999999,15
+3,Bosporus Strait,"timeout (K tuned, event weight)",0.16319999999999993,2.447999999999999,15
+3,Bosporus Strait,"timeout (K tuned, shipment weight)",0.54808,8.2212,15
+3,Bosporus Strait,KM stopping,0.42568,6.3852,15
+3,Bosporus Strait,Weibull stopping,0.5140799999999999,7.711199999999998,15
+3,Bosporus Strait,stratified KM stopping (pre-onset level),0.54808,8.2212,15
+3,Bosporus Strait,hindsight,0.16319999999999993,2.447999999999999,15
+4,Bosporus Strait,always divert,0.51,1.53,3
+4,Bosporus Strait,always wait,0.0408,0.12240000000000001,3
+4,Bosporus Strait,"timeout (K tuned, event weight)",0.0408,0.12240000000000001,3
+4,Bosporus Strait,"timeout (K tuned, shipment weight)",0.0408,0.12240000000000001,3
+4,Bosporus Strait,KM stopping,0.0408,0.12240000000000001,3
+4,Bosporus Strait,Weibull stopping,0.5304,1.5912,3
+4,Bosporus Strait,stratified KM stopping (pre-onset level),0.0408,0.12240000000000001,3
+4,Bosporus Strait,hindsight,0.0408,0.12240000000000001,3
+5,Bosporus Strait,always divert,0.51,1.53,3
+5,Bosporus Strait,always wait,0.0408,0.12240000000000001,3
+5,Bosporus Strait,"timeout (K tuned, event weight)",0.0408,0.12240000000000001,3
+5,Bosporus Strait,"timeout (K tuned, shipment weight)",0.0408,0.12240000000000001,3
+5,Bosporus Strait,KM stopping,0.0408,0.12240000000000001,3
+5,Bosporus Strait,Weibull stopping,0.5304,1.5912,3
+5,Bosporus Strait,stratified KM stopping (pre-onset level),0.0408,0.12240000000000001,3
+5,Bosporus Strait,hindsight,0.0408,0.12240000000000001,3
+6,Bosporus Strait,always divert,0.51,2.04,4
+6,Bosporus Strait,always wait,0.051000000000000004,0.20400000000000001,4
+6,Bosporus Strait,"timeout (K tuned, event weight)",0.051000000000000004,0.20400000000000001,4
+6,Bosporus Strait,"timeout (K tuned, shipment weight)",0.051000000000000004,0.20400000000000001,4
+6,Bosporus Strait,KM stopping,0.051000000000000004,0.20400000000000001,4
+6,Bosporus Strait,Weibull stopping,0.5253,2.1012,4
+6,Bosporus Strait,stratified KM stopping (pre-onset level),0.051000000000000004,0.20400000000000001,4
+6,Bosporus Strait,hindsight,0.051000000000000004,0.20400000000000001,4
+7,Bosporus Strait,always divert,0.51,8.16,16
+7,Bosporus Strait,always wait,0.1734,2.7744,16
+7,Bosporus Strait,"timeout (K tuned, event weight)",0.1734,2.7744,16
+7,Bosporus Strait,"timeout (K tuned, shipment weight)",0.5457000000000001,8.731200000000001,16
+7,Bosporus Strait,KM stopping,0.40545,6.4872,16
+7,Bosporus Strait,Weibull stopping,0.513825,8.2212,16
+7,Bosporus Strait,stratified KM stopping (pre-onset level),0.42967500000000003,6.8748000000000005,16
+7,Bosporus Strait,hindsight,0.1734,2.7744,16
+8,Bosporus Strait,always divert,0.5099999999999998,59.159999999999975,116
+8,Bosporus Strait,always wait,8.670000000000076,1005.7200000000089,116
+8,Bosporus Strait,"timeout (K tuned, event weight)",0.5506241379310343,63.87239999999997,116
+8,Bosporus Strait,"timeout (K tuned, shipment weight)",0.5149241379310343,59.73119999999998,116
+8,Bosporus Strait,KM stopping,0.5291689655172412,61.38359999999998,116
+8,Bosporus Strait,Weibull stopping,0.5105275862068964,59.22119999999998,116
+8,Bosporus Strait,stratified KM stopping (pre-onset level),0.5274103448275861,61.179599999999986,116
+8,Bosporus Strait,hindsight,0.5099999999999998,59.159999999999975,116
+9,Panama Canal,always divert,0.5099999999999998,58.64999999999998,115
+9,Panama Canal,always wait,1.1831999999999987,136.06799999999984,115
+9,Panama Canal,"timeout (K tuned, event weight)",0.5509773913043476,63.36239999999997,115
+9,Panama Canal,"timeout (K tuned, shipment weight)",0.514966956521739,59.22119999999998,115
+9,Panama Canal,KM stopping,0.5256104347826085,60.44519999999998,115
+9,Panama Canal,Weibull stopping,0.5105321739130433,58.711199999999984,115
+9,Panama Canal,stratified KM stopping (pre-onset level),0.5211756521739129,59.93519999999998,115
+9,Panama Canal,hindsight,0.456782608695652,52.52999999999998,115
+10,Strait of Hormuz,always divert,0.51,2.04,4
+10,Strait of Hormuz,always wait,0.051000000000000004,0.20400000000000001,4
+10,Strait of Hormuz,"timeout (K tuned, event weight)",0.051000000000000004,0.20400000000000001,4
+10,Strait of Hormuz,"timeout (K tuned, shipment weight)",0.051000000000000004,0.20400000000000001,4
+10,Strait of Hormuz,KM stopping,0.051000000000000004,0.20400000000000001,4
+10,Strait of Hormuz,Weibull stopping,0.5253,2.1012,4
+10,Strait of Hormuz,stratified KM stopping (pre-onset level),0.051000000000000004,0.20400000000000001,4
+10,Strait of Hormuz,hindsight,0.051000000000000004,0.20400000000000001,4
+11,Strait of Hormuz,always divert,0.51,30.6,60
+11,Strait of Hormuz,always wait,0.6221999999999995,37.33199999999997,60
+11,Strait of Hormuz,"timeout (K tuned, event weight)",0.5885399999999997,35.31239999999998,60
+11,Strait of Hormuz,"timeout (K tuned, shipment weight)",0.5195200000000001,31.171200000000002,60
+11,Strait of Hormuz,KM stopping,0.5348200000000001,32.089200000000005,60
+11,Strait of Hormuz,Weibull stopping,0.51102,30.6612,60
+11,Strait of Hormuz,stratified KM stopping (pre-onset level),0.52428,31.4568,60
+11,Strait of Hormuz,hindsight,0.40800000000000003,24.48,60
+12,Strait of Hormuz,always divert,0.5099999999999998,134.12999999999994,263
+12,Strait of Hormuz,always wait,8.670000000000078,2280.2100000000205,263
+12,Strait of Hormuz,"timeout (K tuned, event weight)",0.5279178707224332,138.84239999999994,263
+12,Strait of Hormuz,"timeout (K tuned, shipment weight)",0.5121718631178706,134.70119999999994,263
+12,Strait of Hormuz,KM stopping,0.5184547528517108,136.35359999999994,263
+12,Strait of Hormuz,Weibull stopping,0.5102326996197717,134.19119999999995,263
+12,Strait of Hormuz,stratified KM stopping (pre-onset level),0.5193079847908745,136.57799999999997,263
+12,Strait of Hormuz,hindsight,0.5099999999999998,134.12999999999994,263
+13,Suez Canal,always divert,0.5099999999999999,3.5699999999999994,7
+13,Suez Canal,always wait,0.08159999999999999,0.5711999999999999,7
+13,Suez Canal,"timeout (K tuned, event weight)",0.08159999999999999,0.5711999999999999,7
+13,Suez Canal,"timeout (K tuned, shipment weight)",0.5537142857142856,3.8759999999999994,7
+13,Suez Canal,KM stopping,0.5537142857142856,3.8759999999999994,7
+13,Suez Canal,Weibull stopping,0.5187428571428571,3.6311999999999998,7
+13,Suez Canal,stratified KM stopping (pre-onset level),0.08159999999999999,0.5711999999999999,7
+13,Suez Canal,hindsight,0.08159999999999999,0.5711999999999999,7
+14,Suez Canal,always divert,0.5099999999999998,532.4399999999998,1044
+14,Suez Canal,always wait,8.670000000000076,9051.48000000008,1044
+14,Suez Canal,"timeout (K tuned, event weight)",0.5145137931034481,537.1523999999998,1044
+14,Suez Canal,"timeout (K tuned, shipment weight)",0.5105471264367816,533.0111999999999,1044
+14,Suez Canal,KM stopping,0.5121298850574711,534.6635999999999,1044
+14,Suez Canal,Weibull stopping,0.5100586206896551,532.5011999999999,1044
+14,Suez Canal,stratified KM stopping (pre-onset level),0.5119344827586206,534.4595999999999,1044
+14,Suez Canal,hindsight,0.5099999999999998,532.4399999999998,1044

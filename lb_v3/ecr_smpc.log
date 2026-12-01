@@ -1,0 +1,4 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected ./.venv, got ./lb_v3/../.venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected ./.venv, got ./lb_v3/../.venv
+Poisson: rule 10293.5 MPC 9854.9 stochastic MPC 9815.6 (-0.40% vs MPC; better on 98%) PI 8892.0
+real demand: rule 10699.5 MPC 10266.7 stochastic MPC 10178.7 (-0.86% vs MPC; better on 98%) PI 9187.3

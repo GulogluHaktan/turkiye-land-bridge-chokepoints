@@ -1,0 +1,9 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected ./.venv, got ./lb/../.venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected ./.venv, got ./lb/../.venv
+done cap0.5_0 3.113 41.78
+done cap0.25_1 2.919 41.97
+done cap0.25_0 2.843 42.08
+done cap0.25_2 2.864 41.97
+done cap0.5_1 2.447 38.38
+done cap0.5_2 2.563 37.34
+tuned done

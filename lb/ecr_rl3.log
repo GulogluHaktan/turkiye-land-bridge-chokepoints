@@ -1,0 +1,6 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected ./.venv, got ./lb/../.venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected ./.venv, got ./lb/../.venv
+done 1 picked 300000 val [10278.6, 10282.5, 10278.2, 10269.2, 10284.3, 10292.7, 10290.9, 10287.9, 10301.2, 10293.7]
+done 0 picked 100000 val [10279.7, 10272.9, 10278.4, 10286.0, 10295.2, 10294.4, 10289.3, 10293.4, 10273.1, 10275.5]
+done 2 picked 100000 val [10278.6, 10276.4, 10289.7, 10308.8, 10301.4, 10305.4, 10320.1, 10320.7, 10316.7, 10307.5]
+ecr rl3 done

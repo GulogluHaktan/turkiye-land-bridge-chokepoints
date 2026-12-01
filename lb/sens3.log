@@ -1,0 +1,10 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected ./.venv, got ./lb/../.venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected ./.venv, got ./lb/../.venv
+base                         | forecast  -20.1% | timeout (K*=0)  -20.5%
+break-even 15 d              | forecast  -20.4% | timeout (K*=0)  -20.5%
+break-even 40 d              | forecast  -19.4% | timeout (K*=0)  -20.5%
+land-bridge extra cost 0.23  | forecast  -11.2% | timeout (K*=0)  -12.3%
+land-bridge extra cost 0.51  | forecast   +0.5% | timeout (K*=14)   -0.3%
+Cape +14 d                   | forecast  -21.7% | timeout (K*=0)  -22.1%
+time share 0.15              | forecast  -23.8% | timeout (K*=0)  -24.1%
+time share 0.50              | forecast  -14.0% | timeout (K*=0)  -14.5%

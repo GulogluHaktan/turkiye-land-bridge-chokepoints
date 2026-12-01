@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+# raw IMF PortWatch data are not redistributed: download them with scripts/download_portwatch.py
+realdata/*.csv
+realdata/*.json
+# large intermediate results and trained models: regenerate with the scripts
+*.pkl
+*.zip
+lb/results_*/
+lb_v3/results_*/
+figures/**/*.png
+figures/**/*.tex
+figures/**/*.json

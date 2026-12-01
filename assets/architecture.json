@@ -1,0 +1,18 @@
+{
+  "lang": "en",
+  "nodes": {
+    "pw":    {"label": "IMF PortWatch\ndaily transits", "pos": [0, 0], "kind": "data"},
+    "ports": {"label": "PortWatch\nport exports", "pos": [0, 2.2], "kind": "data"},
+    "lib":   {"label": "Event library\n(45 episodes)", "pos": [2.6, 0], "kind": "process"},
+    "km":    {"label": "Survival analysis\n(Kaplan-Meier)", "pos": [5.2, -1.1], "kind": "model"},
+    "cal":   {"label": "Joint shifted\ncalendars", "pos": [5.2, 1.1], "kind": "process"},
+    "ship":  {"label": "Single shipment\nwait / divert", "pos": [7.9, -1.1], "kind": "model"},
+    "liner": {"label": "Liner service\n+ land bridge", "pos": [7.9, 1.1], "kind": "model"},
+    "ecr":   {"label": "Empty-container\nnetwork", "pos": [7.9, 2.9], "kind": "model"},
+    "pol":   {"label": "Rules, MPC, RL,\nLP bound, exact DP", "pos": [10.6, 1.1], "kind": "external"},
+    "res":   {"label": "Value of the land bridge\nand policy comparison", "pos": [13.2, 1.1], "kind": "output", "w": 2.6}
+  },
+  "edges": [["pw", "lib"], ["lib", "km"], ["lib", "cal"], ["km", "ship"], ["cal", "liner"], ["cal", "ecr"],
+            ["ports", "ecr", "demand"], ["ship", "pol"], ["liner", "pol"], ["ecr", "pol"], ["pol", "res"]],
+  "groups": [{"label": "decision models", "nodes": ["ship", "liner", "ecr"], "label_at": "top"}]
+}

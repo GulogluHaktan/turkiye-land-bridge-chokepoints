@@ -1,0 +1,4 @@
+false episodes on Poisson noise, per chokepoint-year: v2 settings (min 3 d, base 15) 0.0046; v1-like (min 1 d, base 8) 0.0760
+Shanghai: seasonal index 0.76-1.16; deseasonalised CV 0.18; AR(1) 0.32
+Singapore: seasonal index 0.85-1.09; deseasonalised CV 0.14; AR(1) 0.49
+Red Sea-Hormuz overlap, real record: documented Hormuz 24.8%, all v3 Hormuz episodes 30.8%

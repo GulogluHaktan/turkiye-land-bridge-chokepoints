@@ -1,0 +1,9 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected ./.venv, got ./lb_v3/../.venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected ./.venv, got ./lb_v3/../.venv
+tuned (sf, ss, feed_gap) = (3.5, 5.5, 0.1)
+sea    11200.4
+di     10293.5
+mpc     9854.9
+pi      8892.0
+dual index minus mpc: +4.3% of dual index [+4.2, +4.3]; MPC better on 100% of calendars
+dual index minus pi: +13.6%

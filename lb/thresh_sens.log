@@ -1,0 +1,9 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected ./.venv, got ./lb/../.venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected ./.venv, got ./lb/../.venv
+drop 0.7 rec 0.8: 45 episodes (5 cens.) | event: divert 0.510 timeout 0.304 KM 0.323 hindsight 0.204 | shipment: divert 0.510 timeout 0.504 hindsight 0.480 wait 7.27
+drop 0.6 rec 0.8: 28 episodes (5 cens.) | event: divert 0.510 timeout 0.255 KM 0.276 hindsight 0.210 | shipment: divert 0.510 timeout 0.504 hindsight 0.492 wait 7.84
+drop 0.8 rec 0.8: 118 episodes (6 cens.) | event: divert 0.510 timeout 0.167 KM 0.213 hindsight 0.140 | shipment: divert 0.510 timeout 0.486 hindsight 0.453 wait 6.41
+drop 0.7 rec 0.7: 45 episodes (5 cens.) | event: divert 0.510 timeout 0.161 KM 0.178 hindsight 0.144 | shipment: divert 0.510 timeout 0.504 hindsight 0.483 wait 8.03
+drop 0.7 rec 0.9: 45 episodes (5 cens.) | event: divert 0.510 timeout 0.309 KM 0.301 hindsight 0.246 | shipment: divert 0.510 timeout 0.506 hindsight 0.485 wait 6.51
+drop 0.6 rec 0.7: 27 episodes (4 cens.) | event: divert 0.510 timeout 0.143 KM 0.161 hindsight 0.142 | shipment: divert 0.510 timeout 0.497 hindsight 0.495 wait 8.37
+drop 0.8 rec 0.9: 133 episodes (6 cens.) | event: divert 0.510 timeout 0.224 KM 0.244 hindsight 0.181 | shipment: divert 0.510 timeout 0.489 hindsight 0.448 wait 5.28

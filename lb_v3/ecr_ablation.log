@@ -1,0 +1,6 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected ./.venv, got ./lb_v3/../.venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected ./.venv, got ./lb_v3/../.venv
+base            tuned (3.5, 5.5, 0.1) | rule 10293.5 | MPC 9854.9 | MPC vs rule -4.26% (better on 100%)
+no land bridge  tuned (3, 5.5, 0.1) | rule 10299.5 | MPC 10055.3 | MPC vs rule -2.37% (better on 100%)
+no feeder       tuned (3.5, 5.5, 0.1) | rule 10293.5 | MPC 9900.3 | MPC vs rule -3.82% (better on 100%)
+neither         tuned (3, 5.5, 0.1) | rule 10299.5 | MPC 10276.7 | MPC vs rule -0.22% (better on 62%)
