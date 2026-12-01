@@ -1,5 +1,7 @@
 🇬🇧 English · 🇹🇷 [Türkçe](README.tr.md)
 
+[![DOI](https://zenodo.org/badge/github/1478973780.svg)](https://doi.org/10.5281/zenodo.24710276)
+
 # Türkiye land bridge as a hedge against maritime chokepoint disruptions
 
 **Code and derived data for measuring how much a land bridge through Türkiye is worth when the Red Sea route or the Strait of Hormuz is disrupted, and which decision policies capture that value.**
@@ -168,6 +170,7 @@ Derived data in the repository: the event libraries (`lb/event_library_*.csv`, f
   title  = {The T{\"u}rkiye land bridge as a hedge against maritime chokepoint disruptions},
   author = {{\c C}etino{\u g}lu, Hakan and {\"O}zkurt, Cem and K{\"u}{\c c}{\"u}kler, Kutay and Karsl{\i}o{\u g}lu, Murat and G{\"u}lo{\u g}lu, Haktan Yusuf},
   year   = {2026},
+  doi    = {10.5281/zenodo.24710276},
   note   = {Code and derived data, https://github.com/GulogluHaktan/turkiye-land-bridge-chokepoints}
 }
 ```

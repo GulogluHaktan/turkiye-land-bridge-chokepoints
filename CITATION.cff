@@ -16,6 +16,7 @@ authors:
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-01"
+doi: "10.5281/zenodo.24710276"
 repository-code: "https://github.com/GulogluHaktan/turkiye-land-bridge-chokepoints"
 keywords:
   - land bridge

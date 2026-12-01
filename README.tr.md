@@ -1,5 +1,7 @@
 🇬🇧 [English](README.md) · 🇹🇷 Türkçe
 
+[![DOI](https://zenodo.org/badge/github/1478973780.svg)](https://doi.org/10.5281/zenodo.24710276)
+
 # Deniz boğazı kesintilerine karşı bir güvence olarak Türkiye kara köprüsü
 
 **Kızıldeniz rotası veya Hürmüz Boğazı kesintiye uğradığında Türkiye üzerinden geçen bir kara köprüsünün ne kadar değerli olduğunu ve bu değeri hangi karar politikalarının yakaladığını ölçen kod ve türetilmiş veri.**
@@ -168,6 +170,7 @@ Repodaki türetilmiş veri: olay kütüphaneleri (`lb/event_library_*.csv`, son 
   title  = {The T{\"u}rkiye land bridge as a hedge against maritime chokepoint disruptions},
   author = {{\c C}etino{\u g}lu, Hakan and {\"O}zkurt, Cem and K{\"u}{\c c}{\"u}kler, Kutay and Karsl{\i}o{\u g}lu, Murat and G{\"u}lo{\u g}lu, Haktan Yusuf},
   year   = {2026},
+  doi    = {10.5281/zenodo.24710276},
   note   = {Code and derived data, https://github.com/GulogluHaktan/turkiye-land-bridge-chokepoints}
 }
 ```
