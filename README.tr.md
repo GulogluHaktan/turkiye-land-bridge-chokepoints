@@ -172,5 +172,5 @@ Repodaki türetilmiş veri: olay kütüphaneleri (`lb/event_library_*.csv`, son 
 }
 ```
 
-Lisans: TODO (yazarlar seçecek). Veri: IMF PortWatch, [IMF kullanım koşullarına](https://www.imf.org/external/terms.htm) tabidir.
+Lisans: kod [MIT Lisansı](LICENSE) altındadır. MIT Lisansı IMF PortWatch verisini kapsamaz. Veri: IMF PortWatch, [IMF kullanım koşullarına](https://www.imf.org/external/terms.htm) tabidir.
 İletişim: lütfen bu repoda bir issue açın.

@@ -172,5 +172,5 @@ Derived data in the repository: the event libraries (`lb/event_library_*.csv`, f
 }
 ```
 
-License: TODO (to be chosen by the authors). Data: IMF PortWatch, subject to the [IMF terms of use](https://www.imf.org/external/terms.htm).
+License: code under the [MIT License](LICENSE). The MIT License does not cover the IMF PortWatch data. Data: IMF PortWatch, subject to the [IMF terms of use](https://www.imf.org/external/terms.htm).
 Contact: please open an issue in this repository.
